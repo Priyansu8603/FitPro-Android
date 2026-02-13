@@ -1,0 +1,109 @@
+{
+  "success": true,
+  "data": [
+    {
+      "orderId": "ORD_2024110501",
+      "customerId": "cust_001",
+      "items": [
+        {
+          "productId": "prod_001",
+          "product": {
+            "id": "prod_001",
+            "name": "Paracetamol 500mg",
+            "manufacturer": "PharmaCorp Ltd",
+            "price": 45.00,
+            "imageUrl": "https://via.placeholder.com/300x300.png?text=Paracetamol"
+          },
+          "quantity": 2
+        }
+      ],
+      "totalAmount": 130.00,
+      "status": "delivered",
+      "deliveryType": "delivery",
+      "deliveryAddress": {
+        "id": "addr_001",
+        "type": "home",
+        "addressLine1": "123 Main Street",
+        "addressLine2": "Apartment 4B",
+        "city": "Mumbai",
+        "state": "Maharashtra",
+        "pincode": "400001",
+        "landmark": "Near City Mall",
+        "isDefault": true
+      },
+      "pickupPharmacy": null,
+      "prescriptionIds": [],
+      "paymentStatus": "paid",
+      "createdAt": "2024-11-01T10:30:00Z",
+      "updatedAt": "2024-11-03T16:45:00Z",
+      "estimatedDelivery": "2024-11-03"
+    },
+    {
+      "orderId": "ORD_2024110502",
+      "customerId": "cust_001",
+      "items": [
+        {
+          "productId": "prod_002",
+          "product": {
+            "id": "prod_002",
+            "name": "Amoxicillin 250mg",
+            "manufacturer": "MediCare Pharma",
+            "price": 120.00,
+            "imageUrl": "https://via.placeholder.com/300x300.png?text=Amoxicillin"
+          },
+          "quantity": 1
+        }
+      ],
+      "totalAmount": 180.00,
+      "status": "processing",
+      "deliveryType": "delivery",
+      "deliveryAddress": {
+        "id": "addr_001",
+        "type": "home",
+        "addressLine1": "123 Main Street",
+        "addressLine2": "Apartment 4B",
+        "city": "Mumbai",
+        "state": "Maharashtra",
+        "pincode": "400001",
+        "landmark": "Near City Mall",
+        "isDefault": true
+      },
+      "pickupPharmacy": null,
+      "prescriptionIds": ["presc_001"],
+      "paymentStatus": "paid",
+      "createdAt": "2024-11-04T14:20:00Z",
+      "updatedAt": "2024-11-05T09:10:00Z",
+      "estimatedDelivery": "2024-11-07"
+    },
+    {
+      "orderId": "ORD_2024110503",
+      "customerId": "cust_001",
+      "items": [
+        {
+          "productId": "prod_003",
+          "product": {
+            "id": "prod_003",
+            "name": "Alprazolam 0.5mg",
+            "manufacturer": "NeuroPharm Inc",
+            "price": 85.00,
+            "imageUrl": "https://via.placeholder.com/300x300.png?text=Alprazolam"
+          },
+          "quantity": 1
+        }
+      ],
+      "totalAmount": 85.00,
+      "status": "confirmed",
+      "deliveryType": "pickup",
+      "deliveryAddress": null,
+      "pickupPharmacy": "Apollo Pharmacy - Andheri",
+      "prescriptionIds": ["presc_002"],
+      "paymentStatus": "paid",
+      "createdAt": "2024-11-05T11:00:00Z",
+      "updatedAt": "2024-11-05T11:05:00Z",
+      "estimatedDelivery": null
+    }
+  ],
+  "message": "Orders fetched successfully",
+  "traceId": "trace_mock_005"
+}
+

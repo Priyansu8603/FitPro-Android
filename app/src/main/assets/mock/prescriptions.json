@@ -1,0 +1,17 @@
+{
+  "success": true,
+  "data": {
+    "id": "presc_001",
+    "customerId": "cust_001",
+    "fileUrl": "https://storage.instameds.com/prescriptions/presc_001.pdf",
+    "fileName": "prescription_2024_11_05.pdf",
+    "status": "approved",
+    "uploadedAt": "2024-11-03T10:30:00Z",
+    "reviewedAt": "2024-11-03T12:15:00Z",
+    "reviewedBy": "Dr. Smith",
+    "rejectionReason": null
+  },
+  "message": "Prescription status fetched successfully",
+  "traceId": "trace_mock_003"
+}
+

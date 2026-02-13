@@ -1,0 +1,21 @@
+{
+  "success": true,
+  "data": {
+    "id": "prod_002",
+    "name": "Amoxicillin 250mg",
+    "manufacturer": "MediCare Pharma",
+    "description": "Amoxicillin is a penicillin antibiotic that fights bacteria. It is used to treat many different types of infection caused by bacteria, such as tonsillitis, bronchitis, pneumonia, and infections of the ear, nose, throat, skin, or urinary tract.\n\nDosage: As directed by physician\nStorage: Store at room temperature away from moisture and heat\nWarnings: Do not use if allergic to penicillin antibiotics",
+    "price": 120.00,
+    "mrp": 150.00,
+    "discount": 20.0,
+    "requiresPrescription": true,
+    "scheduleX": false,
+    "category": "Antibiotics",
+    "imageUrl": "https://via.placeholder.com/300x300.png?text=Amoxicillin",
+    "inStock": true,
+    "quantity": 50
+  },
+  "message": "Product details fetched successfully",
+  "traceId": "trace_mock_002"
+}
+

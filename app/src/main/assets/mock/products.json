@@ -1,0 +1,422 @@
+{
+  "success": true,
+  "message": "Products fetched successfully",
+  "data": [
+    {
+      "id": "supp_001",
+      "sku": "ON-GS-001",
+      "name": "Gold Standard 100% Whey",
+      "slug": "gold-standard-whey",
+      "form": "POWDER",
+      "price": 5999.0,
+      "mrp": 7499.0,
+      "discountPercent": 20,
+      "inStock": true,
+      "stockQuantity": 50,
+      "rating": 4.8,
+      "reviewCount": 12500,
+
+      "brand": {
+        "id": "brand_001",
+        "name": "Optimum Nutrition",
+        "slug": "optimum-nutrition",
+        "trustTier": "ULTRA_PREMIUM"
+      },
+
+      "category": {
+        "id": "cat_001",
+        "name": "Protein",
+        "slug": "protein"
+      },
+
+      "dietaryTags": ["GLUTEN_FREE"],
+
+      "flavors": [
+        { "id": "flv_001", "name": "Double Rich Chocolate", "inStock": true },
+        { "id": "flv_002", "name": "Vanilla Ice Cream", "inStock": true }
+      ],
+
+      "sizes": [
+        { "id": "size_001", "displayName": "2 kg", "price": 5999.0, "servings": 66 },
+        { "id": "size_002", "displayName": "1 kg", "price": 3299.0, "servings": 33 }
+      ],
+
+      "healthGoals": ["MUSCLE_GAIN"],
+      "badges": ["Bestseller", "Authentic"],
+
+      "images": [
+        "https://res.cloudinary.com/dlnz6ukow/image/upload/v1768906491/ChatGPT_Image_Jan_20_2026_04_24_18_PM_wvozoe.png",
+        "https://res.cloudinary.com/dlnz6ukow/image/upload/v1768906491/ChatGPT_Image_Jan_20_2026_04_24_18_PM_wvozoe.png",
+        "https://res.cloudinary.com/dlnz6ukow/image/upload/v1768906491/ChatGPT_Image_Jan_20_2026_04_24_18_PM_wvozoe.png",
+        "https://res.cloudinary.com/dlnz6ukow/image/upload/v1768906491/ChatGPT_Image_Jan_20_2026_04_24_18_PM_wvozoe.png"
+      ]
+    },
+
+    {
+      "id": "supp_002",
+      "sku": "MB-BW-001",
+      "name": "Biozyme Performance Whey",
+      "slug": "biozyme-whey",
+      "form": "POWDER",
+      "price": 2999.0,
+      "mrp": 3999.0,
+      "discountPercent": 25,
+      "inStock": true,
+      "stockQuantity": 100,
+      "rating": 4.5,
+      "reviewCount": 8700,
+
+      "brand": {
+        "id": "brand_002",
+        "name": "MuscleBlaze",
+        "slug": "muscleblaze",
+        "trustTier": "PREMIUM"
+      },
+
+      "category": {
+        "id": "cat_001",
+        "name": "Protein",
+        "slug": "protein"
+      },
+
+      "dietaryTags": ["VEGETARIAN"],
+
+      "flavors": [
+        { "id": "flv_003", "name": "Rich Chocolate", "inStock": true }
+      ],
+
+      "sizes": [
+        { "id": "size_003", "displayName": "1 kg", "price": 2999.0, "servings": 28 }
+      ],
+
+      "healthGoals": ["MUSCLE_GAIN"],
+      "badges": ["Popular", "Made in India"],
+
+      "images": [
+        "https://via.placeholder.com/400x400.png?text=MB+Biozyme"
+      ]
+    },
+
+    {
+      "id": "supp_003",
+      "sku": "MP-IW-001",
+      "name": "Impact Whey Protein",
+      "slug": "impact-whey",
+      "form": "POWDER",
+      "price": 2499.0,
+      "mrp": 3299.0,
+      "discountPercent": 24,
+      "inStock": true,
+      "stockQuantity": 75,
+      "rating": 4.6,
+      "reviewCount": 5600,
+
+      "brand": {
+        "id": "brand_003",
+        "name": "Myprotein",
+        "slug": "myprotein",
+        "trustTier": "PREMIUM"
+      },
+
+      "category": {
+        "id": "cat_001",
+        "name": "Protein",
+        "slug": "protein"
+      },
+
+      "dietaryTags": ["VEGETARIAN", "GLUTEN_FREE"],
+
+      "flavors": [
+        { "id": "flv_004", "name": "Chocolate Brownie", "inStock": true },
+        { "id": "flv_005", "name": "Salted Caramel", "inStock": true }
+      ],
+
+      "sizes": [
+        { "id": "size_004", "displayName": "1 kg", "price": 2499.0, "servings": 40 }
+      ],
+
+      "healthGoals": ["MUSCLE_GAIN", "WEIGHT_LOSS"],
+      "badges": ["Value for Money"],
+
+      "images": [
+        "https://via.placeholder.com/400x400.png?text=MP+Impact"
+      ]
+    },
+
+    {
+      "id": "supp_004",
+      "sku": "DY-ISO-001",
+      "name": "ISO100 Hydrolyzed",
+      "slug": "iso100-hydrolyzed",
+      "form": "POWDER",
+      "price": 6499.0,
+      "mrp": 7999.0,
+      "discountPercent": 19,
+      "inStock": true,
+      "stockQuantity": 30,
+      "rating": 4.9,
+      "reviewCount": 3200,
+
+      "brand": {
+        "id": "brand_004",
+        "name": "Dymatize",
+        "slug": "dymatize",
+        "trustTier": "ULTRA_PREMIUM"
+      },
+
+      "category": {
+        "id": "cat_001",
+        "name": "Protein",
+        "slug": "protein"
+      },
+
+      "dietaryTags": ["GLUTEN_FREE", "SUGAR_FREE"],
+
+      "sizes": [
+        { "id": "size_005", "displayName": "1.36 kg", "price": 6499.0, "servings": 47 }
+      ],
+
+      "healthGoals": ["MUSCLE_GAIN"],
+      "badges": ["Premium", "Fast Absorbing"],
+
+      "images": [
+        "https://res.cloudinary.com/dlnz6ukow/image/upload/v1768906491/ChatGPT_Image_Jan_20_2026_04_24_18_PM_wvozoe.png",
+        "https://res.cloudinary.com/dlnz6ukow/image/upload/v1768906491/ChatGPT_Image_Jan_20_2026_04_24_18_PM_wvozoe.png",
+        "https://res.cloudinary.com/dlnz6ukow/image/upload/v1768906491/ChatGPT_Image_Jan_20_2026_04_24_18_PM_wvozoe.png",
+        "https://res.cloudinary.com/dlnz6ukow/image/upload/v1768906491/ChatGPT_Image_Jan_20_2026_04_24_18_PM_wvozoe.png",
+        "https://res.cloudinary.com/dlnz6ukow/image/upload/v1768906491/ChatGPT_Image_Jan_20_2026_04_24_18_PM_wvozoe.png",
+        "https://res.cloudinary.com/dlnz6ukow/image/upload/v1768906491/ChatGPT_Image_Jan_20_2026_04_24_18_PM_wvozoe.png",
+        "https://res.cloudinary.com/dlnz6ukow/image/upload/v1768906491/ChatGPT_Image_Jan_20_2026_04_24_18_PM_wvozoe.png",
+        "https://res.cloudinary.com/dlnz6ukow/image/upload/v1768906491/ChatGPT_Image_Jan_20_2026_04_24_18_PM_wvozoe.png"
+      ]
+    },
+
+    {
+      "id": "supp_005",
+      "sku": "ON-BCAA-001",
+      "name": "Gold Standard BCAA",
+      "slug": "gold-standard-bcaa",
+      "form": "POWDER",
+      "price": 1899.0,
+      "mrp": 2499.0,
+      "discountPercent": 24,
+      "inStock": true,
+      "stockQuantity": 65,
+      "rating": 4.4,
+      "reviewCount": 2100,
+
+      "brand": {
+        "id": "brand_001",
+        "name": "Optimum Nutrition",
+        "slug": "optimum-nutrition",
+        "trustTier": "ULTRA_PREMIUM"
+      },
+
+      "category": {
+        "id": "cat_005",
+        "name": "BCAAs",
+        "slug": "bcaas"
+      },
+
+      "dietaryTags": ["VEGAN", "SUGAR_FREE"],
+      "healthGoals": ["MUSCLE_GAIN", "ENERGY"],
+
+      "badges": ["Vegan"],
+
+      "images": [
+        "https://res.cloudinary.com/dlnz6ukow/image/upload/v1768906491/ChatGPT_Image_Jan_20_2026_04_24_18_PM_wvozoe.png",
+        "https://res.cloudinary.com/dlnz6ukow/image/upload/v1768906491/ChatGPT_Image_Jan_20_2026_04_24_18_PM_wvozoe.png"
+      ]
+    },
+
+    {
+      "id": "supp_005",
+      "sku": "ON-BCAA-001",
+      "name": "Gold Standard BCAA",
+      "slug": "gold-standard-bcaa",
+      "form": "POWDER",
+      "price": 1899.0,
+      "mrp": 2499.0,
+      "discountPercent": 24,
+      "inStock": true,
+      "stockQuantity": 65,
+      "rating": 4.4,
+      "reviewCount": 2100,
+
+      "brand": {
+        "id": "brand_001",
+        "name": "Optimum Nutrition",
+        "slug": "optimum-nutrition",
+        "trustTier": "ULTRA_PREMIUM"
+      },
+
+      "category": {
+        "id": "cat_005",
+        "name": "BCAAs",
+        "slug": "bcaas"
+      },
+
+      "dietaryTags": ["VEGAN", "SUGAR_FREE"],
+      "healthGoals": ["MUSCLE_GAIN", "ENERGY"],
+
+      "badges": ["Vegan"],
+
+      "images": [
+        "https://res.cloudinary.com/dlnz6ukow/image/upload/v1768906491/ChatGPT_Image_Jan_20_2026_04_24_18_PM_wvozoe.png",
+        "https://res.cloudinary.com/dlnz6ukow/image/upload/v1768906491/ChatGPT_Image_Jan_20_2026_04_24_18_PM_wvozoe.png"
+      ]
+    },
+
+    {
+      "id": "supp_005",
+      "sku": "ON-BCAA-001",
+      "name": "Gold Standard BCAA",
+      "slug": "gold-standard-bcaa",
+      "form": "POWDER",
+      "price": 1899.0,
+      "mrp": 2499.0,
+      "discountPercent": 24,
+      "inStock": true,
+      "stockQuantity": 65,
+      "rating": 4.4,
+      "reviewCount": 2100,
+
+      "brand": {
+        "id": "brand_001",
+        "name": "Optimum Nutrition",
+        "slug": "optimum-nutrition",
+        "trustTier": "ULTRA_PREMIUM"
+      },
+
+      "category": {
+        "id": "cat_005",
+        "name": "BCAAs",
+        "slug": "bcaas"
+      },
+
+      "dietaryTags": ["VEGAN", "SUGAR_FREE"],
+      "healthGoals": ["MUSCLE_GAIN", "ENERGY"],
+
+      "badges": ["Vegan"],
+
+      "images": [
+        "https://res.cloudinary.com/dlnz6ukow/image/upload/v1768906491/ChatGPT_Image_Jan_20_2026_04_24_18_PM_wvozoe.png",
+        "https://res.cloudinary.com/dlnz6ukow/image/upload/v1768906491/ChatGPT_Image_Jan_20_2026_04_24_18_PM_wvozoe.png"
+      ]
+    },
+
+    {
+      "id": "supp_005",
+      "sku": "ON-BCAA-001",
+      "name": "Gold Standard BCAA",
+      "slug": "gold-standard-bcaa",
+      "form": "POWDER",
+      "price": 1899.0,
+      "mrp": 2499.0,
+      "discountPercent": 24,
+      "inStock": true,
+      "stockQuantity": 65,
+      "rating": 4.4,
+      "reviewCount": 2100,
+
+      "brand": {
+        "id": "brand_001",
+        "name": "Optimum Nutrition",
+        "slug": "optimum-nutrition",
+        "trustTier": "ULTRA_PREMIUM"
+      },
+
+      "category": {
+        "id": "cat_005",
+        "name": "BCAAs",
+        "slug": "bcaas"
+      },
+
+      "dietaryTags": ["VEGAN", "SUGAR_FREE"],
+      "healthGoals": ["MUSCLE_GAIN", "ENERGY"],
+
+      "badges": ["Vegan"],
+
+      "images": [
+        "https://res.cloudinary.com/dlnz6ukow/image/upload/v1768906491/ChatGPT_Image_Jan_20_2026_04_24_18_PM_wvozoe.png",
+        "https://res.cloudinary.com/dlnz6ukow/image/upload/v1768906491/ChatGPT_Image_Jan_20_2026_04_24_18_PM_wvozoe.png"
+      ]
+    },
+
+    {
+      "id": "supp_005",
+      "sku": "ON-BCAA-001",
+      "name": "Gold Standard BCAA",
+      "slug": "gold-standard-bcaa",
+      "form": "POWDER",
+      "price": 1899.0,
+      "mrp": 2499.0,
+      "discountPercent": 24,
+      "inStock": true,
+      "stockQuantity": 65,
+      "rating": 4.4,
+      "reviewCount": 2100,
+
+      "brand": {
+        "id": "brand_001",
+        "name": "Optimum Nutrition",
+        "slug": "optimum-nutrition",
+        "trustTier": "ULTRA_PREMIUM"
+      },
+
+      "category": {
+        "id": "cat_005",
+        "name": "BCAAs",
+        "slug": "bcaas"
+      },
+
+      "dietaryTags": ["VEGAN", "SUGAR_FREE"],
+      "healthGoals": ["MUSCLE_GAIN", "ENERGY"],
+
+      "badges": ["Vegan"],
+
+      "images": [
+        "https://res.cloudinary.com/dlnz6ukow/image/upload/v1768906491/ChatGPT_Image_Jan_20_2026_04_24_18_PM_wvozoe.png",
+        "https://res.cloudinary.com/dlnz6ukow/image/upload/v1768906491/ChatGPT_Image_Jan_20_2026_04_24_18_PM_wvozoe.png"
+      ]
+    },
+
+    {
+      "id": "supp_005",
+      "sku": "ON-BCAA-001",
+      "name": "Gold Standard BCAA",
+      "slug": "gold-standard-bcaa",
+      "form": "POWDER",
+      "price": 1899.0,
+      "mrp": 2499.0,
+      "discountPercent": 24,
+      "inStock": true,
+      "stockQuantity": 65,
+      "rating": 4.4,
+      "reviewCount": 2100,
+
+      "brand": {
+        "id": "brand_001",
+        "name": "Optimum Nutrition",
+        "slug": "optimum-nutrition",
+        "trustTier": "ULTRA_PREMIUM"
+      },
+
+      "category": {
+        "id": "cat_005",
+        "name": "BCAAs",
+        "slug": "bcaas"
+      },
+
+      "dietaryTags": ["VEGAN", "SUGAR_FREE"],
+      "healthGoals": ["MUSCLE_GAIN", "ENERGY"],
+
+      "badges": ["Vegan"],
+
+      "images": [
+        "https://res.cloudinary.com/dlnz6ukow/image/upload/v1768906491/ChatGPT_Image_Jan_20_2026_04_24_18_PM_wvozoe.png",
+        "https://res.cloudinary.com/dlnz6ukow/image/upload/v1768906491/ChatGPT_Image_Jan_20_2026_04_24_18_PM_wvozoe.png"
+      ]
+    }
+  ]
+}

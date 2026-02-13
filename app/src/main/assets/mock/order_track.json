@@ -1,0 +1,72 @@
+{
+  "success": true,
+  "data": [
+    {
+      "event": "ORDER_PLACED",
+      "timestamp": "2024-11-04T14:20:00Z",
+      "traceId": "trace_001",
+      "referenceId": "ORD_2024110502",
+      "description": "Order has been placed successfully",
+      "status": "completed"
+    },
+    {
+      "event": "PAYMENT_CONFIRMED",
+      "timestamp": "2024-11-04T14:20:30Z",
+      "traceId": "trace_002",
+      "referenceId": "ORD_2024110502",
+      "description": "Payment of ₹180.00 received",
+      "status": "completed"
+    },
+    {
+      "event": "PRESCRIPTION_VERIFIED",
+      "timestamp": "2024-11-04T15:30:00Z",
+      "traceId": "trace_003",
+      "referenceId": "presc_001",
+      "description": "Prescription verified and approved by pharmacist",
+      "status": "completed"
+    },
+    {
+      "event": "ORDER_CONFIRMED",
+      "timestamp": "2024-11-04T16:00:00Z",
+      "traceId": "trace_004",
+      "referenceId": "ORD_2024110502",
+      "description": "Order confirmed by pharmacy",
+      "status": "completed"
+    },
+    {
+      "event": "ORDER_PROCESSING",
+      "timestamp": "2024-11-05T09:00:00Z",
+      "traceId": "trace_005",
+      "referenceId": "ORD_2024110502",
+      "description": "Order is being prepared for shipment",
+      "status": "completed"
+    },
+    {
+      "event": "READY_TO_SHIP",
+      "timestamp": "2024-11-05T09:10:00Z",
+      "traceId": "trace_006",
+      "referenceId": "ORD_2024110502",
+      "description": "Order is packed and ready for pickup by courier",
+      "status": "in_progress"
+    },
+    {
+      "event": "OUT_FOR_DELIVERY",
+      "timestamp": "",
+      "traceId": "trace_007",
+      "referenceId": "ORD_2024110502",
+      "description": "Order is out for delivery",
+      "status": "pending"
+    },
+    {
+      "event": "DELIVERED",
+      "timestamp": "",
+      "traceId": "trace_008",
+      "referenceId": "ORD_2024110502",
+      "description": "Order delivered successfully",
+      "status": "pending"
+    }
+  ],
+  "message": "Order tracking fetched successfully",
+  "traceId": "trace_mock_006"
+}
+

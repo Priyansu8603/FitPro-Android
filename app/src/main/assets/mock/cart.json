@@ -1,0 +1,55 @@
+{
+  "success": true,
+  "data": {
+    "items": [
+      {
+        "productId": "prod_001",
+        "product": {
+          "id": "prod_001",
+          "name": "Paracetamol 500mg",
+          "manufacturer": "PharmaCorp Ltd",
+          "description": "Pain reliever and fever reducer",
+          "price": 45.00,
+          "mrp": 60.00,
+          "discount": 25.0,
+          "requiresPrescription": false,
+          "scheduleX": false,
+          "category": "Pain Relief",
+          "imageUrl": "https://via.placeholder.com/300x300.png?text=Paracetamol",
+          "inStock": true,
+          "quantity": 100
+        },
+        "quantity": 2,
+        "prescriptionId": null
+      },
+      {
+        "productId": "prod_002",
+        "product": {
+          "id": "prod_002",
+          "name": "Amoxicillin 250mg",
+          "manufacturer": "MediCare Pharma",
+          "description": "Antibiotic for bacterial infections",
+          "price": 120.00,
+          "mrp": 150.00,
+          "discount": 20.0,
+          "requiresPrescription": true,
+          "scheduleX": false,
+          "category": "Antibiotics",
+          "imageUrl": "https://via.placeholder.com/300x300.png?text=Amoxicillin",
+          "inStock": true,
+          "quantity": 50
+        },
+        "quantity": 1,
+        "prescriptionId": "presc_001"
+      }
+    ],
+    "subtotal": 210.00,
+    "tax": 21.00,
+    "deliveryCharges": 40.00,
+    "totalAmount": 271.00,
+    "requiresPrescription": true
+  },
+  "message": "Cart fetched successfully",
+  "traceId": "trace_mock_004"
+}
+
